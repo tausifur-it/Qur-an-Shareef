@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Surah Reader - Qur'an Shareef</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-dark">
+  <header class="top-bar">
+    <div class="brand">
+      <a href="index.html" class="logo-link">‹ Back</a>
+      <div>
+        <h1 id="surahTitle">Surah</h1>
+        <p class="sub" id="surahMeta">Loading...</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="themeToggle" class="btn-outline">Light / Dark</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="card-header between">
+        <h3>Surah Details</h3>
+        <div class="font-controls">
+          <button class="btn-outline small" data-size="sm">Aa</button>
+          <button class="btn-outline small" data-size="md">Aa</button>
+          <button class="btn-outline small" data-size="lg">Aa</button>
+        </div>
+      </div>
+
+      <div id="surahLoading" class="status-text">Loading Surah...</div>
+      <div id="surahError" class="status-text error" style="display:none;">
+        Unable to load this Surah. Please check the link or try again later.
+      </div>
+
+      <div id="ayahContainer" class="ayah-wrapper" style="display:none;">
+        <!-- Ayahs injected here -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Qur'an Shareef Website</p>
+  </footer>
+
+  <script src="js/surah.js"></script>
+</body>
+</html>

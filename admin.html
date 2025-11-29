@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin - Qur'an Shareef</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-dark">
+  <header class="top-bar">
+    <div class="brand">
+      <a href="index.html" class="logo-link">‹ Back</a>
+      <div>
+        <h1>Admin Panel</h1>
+        <p class="sub">Manage featured Surahs & settings</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Login Section -->
+    <section id="loginSection" class="card">
+      <div class="card-header">
+        <h3>Admin Login</h3>
+      </div>
+      <div class="card-body">
+        <p class="hint">Enter admin password to continue.</p>
+        <input type="password" id="adminPassword" placeholder="Password" />
+        <button id="loginBtn" class="btn-gold">Login</button>
+        <p class="status-text error" id="loginError" style="display:none;">
+          Incorrect password. Try again.
+        </p>
+      </div>
+    </section>
+
+    <!-- Admin Content -->
+    <section id="adminContent" class="card" style="display:none;">
+      <div class="card-header between">
+        <h3>Featured Surahs</h3>
+        <button id="logoutBtn" class="btn-outline small">Logout</button>
+      </div>
+      <div class="card-body">
+        <p class="hint">
+          Add Surah numbers (1–114) that you want to highlight on the homepage.
+        </p>
+        <div class="form-row">
+          <input type="number" id="featuredInput" min="1" max="114" placeholder="Surah number" />
+          <button id="addFeaturedBtn" class="btn-gold">Add</button>
+        </div>
+        <div id="featuredAdminList" class="pill-row"></div>
+        <button id="clearFeaturedBtn" class="btn-outline danger small">
+          Clear All Featured
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Qur'an Shareef Website • Admin</p>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>
